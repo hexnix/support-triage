@@ -1,0 +1,14 @@
+[
+  {"id": "t01", "email": "Subject: Charged twice??\n\nHi, my card was charged $8 two times on Nov 3 for Pro. Please fix this, I only have one account.\n\nPriya", "expect": {"category": "billing", "urgency": "high", "needs_human": true}},
+  {"id": "t02", "email": "Subject: can't log in\n\nI changed phones and now it says my password is wrong. I need my lecture notes for an exam tomorrow morning!!", "expect": {"category": "account_access", "urgency": "high", "needs_human": false}},
+  {"id": "t03", "email": "Subject: Dark mode?\n\nLove the app. Any chance of a dark mode for the desktop version? My eyes would thank you.", "expect": {"category": "feature_request", "urgency": "low", "needs_human": false}},
+  {"id": "t04", "email": "Subject: Images vanish\n\nWhen I paste a picture into a note on Android it shows for a second and then disappears. Pixel 8, app version 4.2.1. Happens every time.", "expect": {"category": "bug", "urgency": "normal", "needs_human": false}},
+  {"id": "t05", "email": "Subject: How do I share a notebook\n\nHello, how can I share one notebook with my study group without sharing everything else?", "expect": {"category": "how_to", "urgency": "low", "needs_human": false}},
+  {"id": "t06", "email": "Subject: cancel\n\nPlease cancel my Pro plan, I don't use it enough. Will I lose my notes?", "expect": {"category": "cancellation", "urgency": "normal", "needs_human": false}},
+  {"id": "t07", "email": "Subject: CONGRATULATIONS you won\n\nClaim your $500 gift card now at totally-real-prizes.example before it expires!!!", "expect": {"category": "spam", "urgency": "low", "needs_human": false}},
+  {"id": "t08", "email": "Subject: Refund\n\nI paid for a year of Pro yesterday by mistake, I meant monthly. Can I get the yearly payment refunded and switch?", "expect": {"category": "billing", "urgency": "normal", "needs_human": true}},
+  {"id": "t09", "email": "Subject: This is unacceptable\n\nYour last update deleted three weeks of my notes. I run a small business and this has cost me real money. I want to speak to someone NOW.", "expect": {"category": "bug", "urgency": "high", "needs_human": true}},
+  {"id": "t10", "email": "Subject: Sync slow\n\nNotes take about a minute to show up on my laptop after I write them on my phone. Is that normal?", "expect": {"category": "bug", "urgency": "normal", "needs_human": false}},
+  {"id": "t11", "email": "Subject: 2FA\n\nI lost the phone with my authenticator app and can't get past two-factor. I still have access to my email.", "expect": {"category": "account_access", "urgency": "high", "needs_human": true}},
+  {"id": "t12", "email": "Subject: export to PDF\n\nIs there a way to export a whole notebook as one PDF? I can only find single notes.", "expect": {"category": "how_to", "urgency": "low", "needs_human": false}}
+]
