@@ -32,7 +32,19 @@ pytest                    # checks the plumbing without calling the API
 
 ## Results
 
-Not run yet with a live key. Run `python evaluate.py` and paste its scores here.
+Run on 8 Dec 2026 with Claude against the 12 labelled tickets (full table and every draft reply in [results.md](results.md)):
+
+| Field | Matches the label |
+| --- | --- |
+| Category | 12 of 12 (100%) |
+| Urgency | 11 of 12 (92%) |
+| Needs a person | 11 of 12 (92%) |
+
+The two misses, and what they say:
+- **t08** (a yearly plan bought by mistake, refund asked): marked high urgency, labelled normal. A judgement call; the label could be argued either way.
+- **t12** (how to export a notebook as one PDF): sent to a person, labelled not needed. The model was cautious because the feature may not exist; a line in the policy about unknown features would settle it.
+
+Run it yourself from the Actions tab (Evaluate), with your own key in the `ANTHROPIC_API_KEY` secret.
 
 ## How I built it with AI
 
