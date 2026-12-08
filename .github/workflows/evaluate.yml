@@ -1,0 +1,27 @@
+# Runs the 12-ticket evaluation with the API key kept in this repo's secrets
+# (Settings > Secrets and variables > Actions > ANTHROPIC_API_KEY), then commits results.md.
+name: Evaluate
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - name: Score the 12 test tickets
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python evaluate.py | tee scores.txt
+      - name: Save results.md
+        run: |
+          echo "## Scores" >> "$GITHUB_STEP_SUMMARY"; cat scores.txt >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add results.md
+          git commit -m "Evaluation results" && git push || echo "No change"
